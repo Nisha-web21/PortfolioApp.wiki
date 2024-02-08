@@ -1,4 +1,4 @@
-* [Home page] (Home)
+* [Home page](Home)
 * Quick starts 
- *[Getting started](Getting-started-with-wiki)
- *[Samples] (samples)
+  * [Getting started](Getting-started-with-wiki)
+  * [Samples](samples)
